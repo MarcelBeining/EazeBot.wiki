@@ -1,3 +1,5 @@
+_Anleitung geschrieben von Algo, vielen Dank._
+
 ## Vorraussetzung:
 
 - Erstellen eines AWS: Ubuntu Server 16.04 LTS (HVM)
@@ -44,10 +46,11 @@ nano botConfig.json
 sudo apt install python3-pip
 ````
 ### Eazebot installieren
+````
 cd //wechsel ins Hauptverzeichnis
-cd EazeBot //wechsel ins Eazebotverzeichnis
-sudo python3 setup.py install // installieren vom Bot, dauert etwas
-
+cd EazeBot //wechsel ins EazeBot-Verzeichnis
+sudo python3 setup.py install // installieren des Bots, dauert etwas
+````
 - mit STRG Z kann dann aus Python zurück zur Konsole gesprungen werden
 
 ### Updaten und Starten vom Bot:
@@ -56,8 +59,7 @@ python3 -m pip install eazebot --upgrade //upgraden des Bots
 cd eazebot // Verzeichniswechsel
 python3 EazeBot.py // Starten des Bots
 ````
-### 
-Fertig
+### Fertig
 - Über den Telegram kann nun mit dem Bot komuniziert werden
 - Falls Putty beendet bzw. geschlossen wird ist auch der Bot bzw. Eazebot beendet.    
 1. Abhilfe schafft z.B. https://wiki.ubuntuusers.de/Screen/
