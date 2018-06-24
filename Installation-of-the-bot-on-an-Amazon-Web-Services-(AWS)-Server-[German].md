@@ -1,4 +1,4 @@
-_Anleitung geschrieben von Algo, vielen Dank._
+_Anleitung geschrieben von Algo (vielen Dank!), modifiziert von Marcel_
 
 ## Vorraussetzung:
 
@@ -25,6 +25,7 @@ sudo apt-get upgrade    //Ubuntu upgraden
 sudo apt-get install git // Git installieren
 ````
 ###  Bot herunterladen und Verzeichnis wechseln
+- Anmerkung: Dies entspricht der Installation durch herunterladen, eine Alternative ist pip zu nutzen (siehe [hier](https://github.com/MarcelBeining/EazeBot#installing) )
 ````
 git clone git://github.com/MarcelBeining/EazeBot.git  // Bot herunterladen
 cd EazeBot // Wechsel ins Verzeichnis EazeBot
@@ -39,8 +40,9 @@ nano APIs.Json //Exchanges einrichten
 nach Dateneingabe „STRG X“ Datei beenden, y Änderungen speichern, enter
 
 ### Analog dazu den Telegram Bot einrichten
+````
 nano botConfig.json
-
+````
 ### Python Version 3 installieren
 ````
 sudo apt install python3-pip
@@ -53,9 +55,8 @@ sudo python3 setup.py install // installieren des Bots, dauert etwas
 ````
 - mit STRG Z kann dann aus Python zurück zur Konsole gesprungen werden
 
-### Updaten und Starten vom Bot:
+### Starten des Bots:
 ````
-python3 -m pip install eazebot --upgrade //upgraden des Bots
 cd eazebot // Verzeichniswechsel
 python3 EazeBot.py // Starten des Bots
 ````
