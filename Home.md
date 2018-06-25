@@ -8,7 +8,7 @@ All installation and configuration steps are explained in the [main readme file]
 
 Here is a very detailed German installation and configuration tutorial by Dragan: [Schritt-für-Schritt-Installationsanleitung](https://github.com/MarcelBeining/EazeBot/blob/master/docs/Schritt-fuer-Schritt-Installationsanleitung.pdf)
 
-**Note:** As explained in the tutorial, we simplified installation of the bot on Windows: Simply download and execute [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/install_and_init_bot_here.bat)
+**Note:** As explained in the tutorial, we simplified installation of the bot on Windows: Simply download and execute [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/install_and_init_bot_here.bat) (Python3 installation, with activated "Add Python to PATH" checkbox assumed)
 
 ## Installation on a server
 
