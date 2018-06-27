@@ -30,13 +30,13 @@ sudo apt-get update
 sudo apt-get -y upgrade
 sudo apt install python3-pip
 ````
-###  Bot installieren 
+###  Bot installieren
 ````
-python3 -m pip install eazebot
+sudo python3 -m pip install eazebot
 ````
 - In ein Wunschverzeichnis wechseln und dort folgendes ausführen um die Konfigurationsdateien zu kopieren
 ````
-python -c "from eazebot.EazeBot import copyJSON; copyJSON()"
+python3 -c "from eazebot.EazeBot import copyJSON; copyJSON()"
 ````
 - der Ordner sollte nun _APIs.json_, _botConfig.json_, _updateBot.bat_ und _startBotScript.py_ enthalten, was man mit dem `ls` Befehl checken kann.
 
@@ -66,3 +66,9 @@ z.B. nach Neustart von Putty
 3. dann dort den Bot starten (siehe Schritt _Updaten und Starten vom Bot_)
 
 - Putty kann nun geschlossen werden ohne dass der Bot beendet wird
+
+### Updaten
+Vergesst nicht regelmäßig euren Bot mit folgendem Befehl upzudaten:
+````
+sudo python3 -m pip install eazebot --upgrade
+````
