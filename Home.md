@@ -17,3 +17,17 @@ Here is a very detailed German installation and configuration tutorial by Dragan
 # Controlling EazeBot
 
 [Description of buttons in the main menu of the telegram GUI [German]](https://github.com/MarcelBeining/EazeBot/wiki/Description-of-buttons-%5BGerman%5D)
+
+
+# How To Submit An Issue
+If you want to submit an issue and you want your issue to be resolved quickly, here's a checklist for you:
+
+- Read this Wiki and the [README](https://github.com/MarcelBeining/EazeBot/blob/master/readme.md)!
+- Search for similar issues first to avoid duplicates.
+- Check if you are running the newest version of the bot.
+- If your issue is unique, along with a basic description of the failure, the following IS REQUIRED:
+    - what version of EazeBot do you use?
+    - what ccxt version is installed? you can find this by typining `pip list` in python
+    - which exchange is it?
+    - what did you try to do before the error came?
+    - did the _telegramEazeBot.log_ file report anything when you encountered the problem? If yes, please paste this part, too.
