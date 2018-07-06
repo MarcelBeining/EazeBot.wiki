@@ -35,7 +35,7 @@ sudo apt install python3-pip
 ````
 sudo python3 -m pip install eazebot
 ````
-- In ein Wunschverzeichnis wechseln und dort folgendes ausführen um die Konfigurationsdateien zu kopieren
+- Erstellt euch nun einen Ordner mit beliebigem Namen (z.B. `mkdir eazebot`), wechselt in dieses Verzeichnis (`cd eazebot`) führt dort folgendes aus, um die Konfigurationsdateien zu kopieren
 ````
 python3 -c "from eazebot.EazeBot import copyJSON; copyJSON()"
 ````
@@ -43,7 +43,7 @@ python3 -c "from eazebot.EazeBot import copyJSON; copyJSON()"
 
 ###  Daten für den Bot eintragen
 ````
-nano APIs.Json //Exchanges einrichten
+nano APIs.json //Exchanges einrichten
 ````
 - ungenutze Exchanges rauslöschen oder hinzufügen (siehe auch Listenlink aus https://github.com/MarcelBeining/EazeBot )
 - In Nano kann mit der rechten Maustaste die Zwischenablage von Windows z.B. in das Terminalfenst eingefügt werden. Mit Strg+K zum ausschneiden von Zeilen, Strg+U zum einfügen dieser Zeilen
