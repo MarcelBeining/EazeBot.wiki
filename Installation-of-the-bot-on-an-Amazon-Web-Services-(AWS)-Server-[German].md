@@ -1,5 +1,6 @@
 _Anleitung geschrieben von Algo (vielen Dank!), modifiziert von Marcel_
 
+# Installation
 ## Vorraussetzung:
 
 - Erstellen eines AWS: Ubuntu Server 16.04 LTS (HVM)
@@ -72,3 +73,33 @@ Vergesst nicht regelmäßig euren Bot mit folgendem Befehl upzudaten:
 ````
 sudo python3 -m pip install eazebot --upgrade
 ````
+
+# Einrichtung Autostart für Ubuntu Server AWS
+
+1.  Local-Datei öffnen
+````
+sudo nano /etc/rc.local
+````
+2. folgendes VOR das „Exit 0“ einfügen (startet einen Screen/Hintergrundfenster mit dem Namen eazebot und führt die Datei „meinautostart“ aus als Benutzer Ubuntu):
+````
+/usr/bin/sudo -u ubuntu /usr/bin/screen -dmS eazebot /home/ubuntu/meinautostart
+````
+3. mit STRG+X, y, enter die Datei speichern
+4. Datei „meinautostart“ erstellen und öffnen
+```` 
+nano meinautostart
+````
+5. folgendes einfügen:
+````
+#!/bin/sh
+cd /
+cd home/ubuntu/
+python3 startBotScript.py
+exit 0
+````
+6. mit STRG+X, y, enter die Datei speichern/erstellen
+
+Nach einem Reboot (`sudo reboot`) sollte Eazebot automatisch starten, mit `screen -r` oder `screen -x eazebot` kann man zu dem Hintergrundfenster wechseln, in dem der Bot läuft. Mit STRG-X lässt sich z.B. der Bot anhalten.
+
+Falls nach dem reboot der Bot nicht gestartet wird, müssen evtl. noch die Benutzerrechte der Dateien
+meinautostart und/oder „startBotScript.py“ mit z.B. `chmod -777 meinautostart` angepasst werden
