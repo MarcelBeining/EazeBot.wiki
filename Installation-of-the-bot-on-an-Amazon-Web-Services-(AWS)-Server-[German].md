@@ -97,9 +97,11 @@ cd home/ubuntu/
 python3 startBotScript.py
 exit 0
 ````
+**Wichtig:** Solltet ihr beim Schritt [Bot installieren](https://github.com/MarcelBeining/EazeBot/wiki/Installation-of-the-bot-on-an-Amazon-Web-Services-(AWS)-Server-%5BGerman%5D#bot-installieren) ein Verzeichnis für den EazeBot angelegt haben, muss die dritte Zeile auf dieses Verzeichnis hinweisen, also wenn der Ordner eazebot heißt: `cd home/ubuntu/eazebot`
+
 6. mit STRG+X, y, enter die Datei speichern/erstellen
 
-Nach einem Reboot (`sudo reboot`) sollte Eazebot automatisch starten, mit `screen -r` oder `screen -x eazebot` kann man zu dem Hintergrundfenster wechseln, in dem der Bot läuft. Mit STRG-X lässt sich z.B. der Bot anhalten.
+Nach einem Reboot (`sudo reboot`) sollte Eazebot automatisch starten, mit `screen -r` oder `screen -x eazebot` kann man zu dem Hintergrundfenster wechseln, in dem der Bot läuft. Mit STRG-C lässt sich z.B. der Bot anhalten.
 
 Falls nach dem reboot der Bot nicht gestartet wird, müssen evtl. noch die Benutzerrechte der Dateien
 meinautostart und/oder „startBotScript.py“ mit z.B. `chmod -777 meinautostart` angepasst werden
