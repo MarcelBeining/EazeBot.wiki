@@ -18,6 +18,10 @@ Here is a very detailed German installation and configuration tutorial by Dragan
 
 [Description of buttons in the main menu of the telegram GUI [German]](https://github.com/MarcelBeining/EazeBot/wiki/Description-of-buttons-%5BGerman%5D)
 
+# Common sources of problems
+- Be nice to the bot, remember it has to connect to multiple exchanges, ask stuff, calculate and report back to you. Especially when your internet connection (or that of the bot) is not the best, things can take up to 10 seconds! So do not wildly click around or retype things, when the bot is not immediately responding! ;-)
+- Installation and updating of the bot has to be done with admin rights (Windows: Right click and "Run as administrator"; Linux: `sudo ` followed by the command)!
+- json files: These files are a list of parameters the bot has to read. They ALWAYS have to start with a `{` and end with a `}`! Also, at the end of each line that defines a parameter, there has to be a comma EXCEPT for the very last parameter. People often mess this up when they add more than the two example exchanges in *APIs.json* or have less.
 
 # How To Submit An Issue
 If you want to submit an issue and you want your issue to be resolved quickly, here's a checklist for you:
