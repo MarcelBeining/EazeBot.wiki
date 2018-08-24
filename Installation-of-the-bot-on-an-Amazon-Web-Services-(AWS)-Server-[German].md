@@ -57,12 +57,12 @@ python3 startBotScript.py // Starten des Bots
 ### Fertig
 - Über den Telegram kann nun mit dem Bot komuniziert werden
 - Falls Putty beendet bzw. geschlossen wird ist auch der Bot bzw. Eazebot beendet.    
-1. Abhilfe schafft z.B. https://wiki.ubuntuusers.de/Screen/
+- Abhilfe schafft z.B. https://wiki.ubuntuusers.de/Screen/
 z.B. nach Neustart von Putty
+1. `sudo apt-get install screen`
 2. screen -S xyz //neue Sitzung mit Namen xyz wird innerhalb Putty gestartet und verwendet
 3. dann dort den Bot starten (siehe Schritt _Updaten und Starten vom Bot_)
-
-- Putty kann nun geschlossen werden ohne dass der Bot beendet wird
+4. Putty kann nun geschlossen werden ohne dass der Bot beendet wird
 
 ### Updaten
 Vergesst nicht regelmäßig euren Bot mit folgendem Befehl upzudaten:
