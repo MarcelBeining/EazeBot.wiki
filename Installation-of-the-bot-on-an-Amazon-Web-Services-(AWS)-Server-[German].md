@@ -20,16 +20,11 @@ Einrichtung dazu siehe: https://docs.aws.amazon.com/de_de/AWSEC2/latest/UserGuid
 ## Schritte
 ### Verbindung per Putty zu AWS aufbauen:
 - Standardpasswort: ubuntu
-- Ubuntu einrichten und Git herunterladen:
-````
-sudo apt-get update    //Ubuntu updaten
-sudo apt-get upgrade    //Ubuntu upgraden
-sudo apt-get install git // Git installieren
-````
+
 ### Python PIP für Python installieren
 ````
-sudo apt-get update
-sudo apt-get -y upgrade
+sudo apt-get update    //Paketliste updaten
+sudo apt-get -y upgrade    //installierte Software upgraden
 sudo apt install python3-pip
 ````
 ###  Bot installieren
