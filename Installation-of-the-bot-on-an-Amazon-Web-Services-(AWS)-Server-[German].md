@@ -7,7 +7,7 @@ _Anleitung geschrieben von Algo (vielen Dank!), modifiziert von Marcel_
 - Erstellen eines Ubuntu Server 16.04 LTS (HVM) mit AWS EC2 (nach dem Erstellen eines AWS Accounts kann es bis zu 24h dauern, bis das funktioniert)
 
 - Putty Terminalprogramm Zugriff per SSH https://putty.org/
-- Puttygen https://putty.org/ (zur Verwendung des Schlüss        
+- Puttygen https://putty.org/ (zur Verwendung des Schlüssels        
 Einrichtung dazu siehe: https://docs.aws.amazon.com/de_de/AWSEC2/latest/UserGuide/putty.html
 
 
