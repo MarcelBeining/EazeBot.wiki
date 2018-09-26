@@ -27,13 +27,24 @@ sudo apt-get update    //Paketliste updaten
 sudo apt-get -y upgrade    //installierte Software upgraden
 sudo apt install python3-pip
 ````
+Sollte es Probleme mit dieser Installation (segmentation fault/Speicherzugriffsfehler) geben, empfiehlt es sich stattdessen Python3.7 zu installieren. Siehe [Anleitung](https://github.com/MarcelBeining/EazeBot/wiki#segmentation-fault-speicherzugriffsfehler).
+
 ###  Bot installieren
+Für Python Standardinstallation:
 ````
 sudo python3 -m pip install eazebot
+````
+Für Python3.7
+````
+sudo python3.7 -m pip install eazebot
 ````
 - Erstellt euch nun einen Ordner mit beliebigem Namen (z.B. `mkdir eazebot`), wechselt in dieses Verzeichnis (`cd eazebot`) führt dort folgendes aus, um die Konfigurationsdateien zu kopieren
 ````
 python3 -c "from eazebot.EazeBot import copyJSON; copyJSON()"
+````
+oder für Python3.7
+````
+python3.7 -c "from eazebot.EazeBot import copyJSON; copyJSON()"
 ````
 - der Ordner sollte nun _APIs.json_, _botConfig.json_, _updateBot.bat_ und _startBotScript.py_ enthalten, was man mit dem `ls` Befehl checken kann.
 
@@ -54,6 +65,10 @@ nano botConfig.json
 ````
 python3 startBotScript.py // Starten des Bots
 ````
+bzw für Python3.7
+````
+python3.7 startBotScript.py // Starten des Bots
+````
 ### Fertig
 - Über den Telegram kann nun mit dem Bot komuniziert werden
 - Falls Putty beendet bzw. geschlossen wird ist auch der Bot bzw. Eazebot beendet.    
@@ -69,7 +84,10 @@ Vergesst nicht regelmäßig euren Bot mit folgendem Befehl upzudaten:
 ````
 sudo python3 -m pip install eazebot --upgrade
 ````
-
+bzw für Python3.7
+````
+sudo python3.7 -m pip install eazebot --upgrade
+````
 # Einrichtung Autostart für Ubuntu Server AWS
 
 1.  Local-Datei öffnen
@@ -90,7 +108,7 @@ nano meinautostart
 #!/bin/sh
 cd /
 cd home/ubuntu/
-python3 startBotScript.py
+python3 startBotScript.py  # bzw python3.7
 exit 0
 ````
 **Wichtig:** Solltet ihr beim Schritt [Bot installieren](https://github.com/MarcelBeining/EazeBot/wiki/Installation-of-the-bot-on-an-Amazon-Web-Services-(AWS)-Server-%5BGerman%5D#bot-installieren) ein Verzeichnis für den EazeBot angelegt haben, muss die dritte Zeile auf dieses Verzeichnis hinweisen, also wenn der Ordner eazebot heißt: `cd home/ubuntu/eazebot`
