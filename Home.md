@@ -10,6 +10,10 @@ Here is a very detailed German installation and configuration tutorial by Dragan
 
 **Note:** As explained in the tutorial, we simplified installation of the bot on Windows: Simply download and execute [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/install_and_init_bot_here.bat) (Python3 installation, with activated "Add Python to PATH" checkbox assumed)
 
+## Installation on a Raspberry PI
+
+[Tutorial for installation of the bot on a Raspberry PI including installation of the Raspbian OS [German]](https://github.com/MarcelBeining/EazeBot/blob/master/docs/eazebot-auf-raspberry%20V0.5%20.pdf)
+
 ## Installation on a server
 
 [Tutorial for installation of the bot on an Amazon Web Services (AWS) Server [German]](https://github.com/MarcelBeining/EazeBot/wiki/Installation-of-the-bot-on-an-Amazon-Web-Services-(AWS)-Server-%5BGerman%5D)
