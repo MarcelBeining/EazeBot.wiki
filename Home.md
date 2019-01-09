@@ -76,3 +76,10 @@ If you want to submit an issue and you want your issue to be resolved quickly, h
     - which exchange is it?
     - what did you try to do before the error came?
     - did the _telegramEazeBot.log_ file report anything when you encountered the problem? If yes, please paste this part, too.
+
+# Want some new feature?
+You think that EazeBot can be improved by the addition of some feature you have in mind?
+Just go to issues and click on "New issue" and then "Feature request".
+If you want to give me some incentive to implement your feature as fast as possible, go to
+https://beerpay.io/MarcelBeining/EazeBot
+and make a wish (you can even import the issue URL).
