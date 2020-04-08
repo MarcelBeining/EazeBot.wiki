@@ -56,7 +56,7 @@ python3.7 -m pip install eazebot
 - You're done! Now you can go to your eazebot folder and run eazebot under python3.7 (be sure to use `python3.7` as command, otherwise you run a different python version)
 ````
 cd ~/eazebot #this could be different, depending on where you set up your eazebot folder
-python3.7 startBotScript.py
+python3.7 -m eazebot
 ````
 
 ## Other
