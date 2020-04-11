@@ -6,17 +6,19 @@ Welcome to the EazeBot wiki!
 
 All installation and configuration steps are explained in the [main readme file](https://github.com/MarcelBeining/EazeBot/blob/master/readme.md) of the repo.
 
-Here is a very detailed German installation and configuration tutorial by Dragan: [Schritt-für-Schritt-Installationsanleitung](https://github.com/MarcelBeining/EazeBot/blob/master/docs/Schritt-fuer-Schritt-Installationsanleitung.pdf)
+Here is a very detailed German installation and configuration tutorial by Dragan: **OLD** [Schritt-für-Schritt-Installationsanleitung](https://github.com/MarcelBeining/EazeBot/blob/master/docs/Schritt-fuer-Schritt-Installationsanleitung.pdf)
 
-**Note:** As explained in the tutorial, we simplified installation of the bot on Windows: Simply download and execute [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/install_and_init_bot_here.bat) (Python3 installation, with activated "Add Python to PATH" checkbox assumed)
+**Note:** As explained in the tutorial, we simplified installation of the bot on Windows: 
++ For installation as python package, simply download and execute [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/install_and_init_bot_here.bat) ([Python3](https://www.python.org/downloads/windows/) installation, with activated "Add Python to PATH" checkbox assumed)
++ For installation as docker container, download [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/docker-compose.yml), go to a terminal, cd to the folder and run the command `docker-compose run eazebot --init` ([Docker Desktop](https://docs.docker.com/docker-for-windows/install/) installation assumed)
 
 ## Installation on a Raspberry PI
 
-[Tutorial for installation of the bot on a Raspberry PI including installation of the Raspbian OS [German]](https://github.com/MarcelBeining/EazeBot/blob/master/docs/eazebot-auf-raspberry%20V0.5%20.pdf)
+**OLD** [Tutorial for installation of the bot on a Raspberry PI including installation of the Raspbian OS [German]](https://github.com/MarcelBeining/EazeBot/blob/master/docs/eazebot-auf-raspberry%20V0.5%20.pdf)
 
 ## Installation on a server
 
-[Tutorial for installation of the bot on an Amazon Web Services (AWS) Server [German]](https://github.com/MarcelBeining/EazeBot/wiki/Installation-of-the-bot-on-an-Amazon-Web-Services-(AWS)-Server-%5BGerman%5D)
+**OLD** [Tutorial for installation of the bot on an Amazon Web Services (AWS) Server [German]](https://github.com/MarcelBeining/EazeBot/wiki/Installation-of-the-bot-on-an-Amazon-Web-Services-(AWS)-Server-%5BGerman%5D)
 
 # Controlling EazeBot
 
