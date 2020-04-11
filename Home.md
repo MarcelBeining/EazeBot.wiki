@@ -9,7 +9,7 @@ All installation and configuration steps are explained in the [main readme file]
 Here is a very detailed German installation and configuration tutorial by Dragan: **OLD** [Schritt-für-Schritt-Installationsanleitung](https://github.com/MarcelBeining/EazeBot/blob/master/docs/Schritt-fuer-Schritt-Installationsanleitung.pdf)
 
 **Note:** As explained in the tutorial, we simplified installation of the bot on Windows: 
-+ For installation as python package, simply download and execute [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/install_and_init_bot_here.bat) ([Python3](https://www.python.org/downloads/windows/) installation, with activated "Add Python to PATH" checkbox assumed)
++ For installation as python package, simply download and execute [this File](https://raw.githubusercontent.com/MarcelBeining/EazeBot/master/install_and_init_bot_here.bat) ([Python3](https://www.python.org/downloads/windows/) installation, with activated "Add Python to PATH" checkbox assumed)
 + For installation as docker container, download [this File](https://github.com/MarcelBeining/EazeBot/wiki/files/docker-compose.yml), go to a terminal, cd to the folder and run the command `docker-compose run eazebot --init` ([Docker Desktop](https://docs.docker.com/docker-for-windows/install/) installation assumed)
 
 ## Installation on a Raspberry PI
